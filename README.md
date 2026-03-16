@@ -1,3 +1,7 @@
+# project details
+Rendering a dynamic React component utilizing .map and passed props to practice .map
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
